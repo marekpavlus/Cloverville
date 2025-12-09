@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="900.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.Cloverville_Controller">
+  <tabs>
+      <Tab fx:id="Residents" text="Residents" onSelectionChanged="#tabChanged">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <TableView fx:id="residentsTable" prefHeight="300.0" prefWidth="900.0">
+                    <columns>
+                      <TableColumn fx:id="firstNameCol" prefWidth="225.0" text="First Name" />
+                      <TableColumn fx:id="lastNameCol" prefWidth="225.0" text="Last Name" />
+                        <TableColumn fx:id="emailCol" prefWidth="225.0" text="E-mail" />
+                        <TableColumn fx:id="pointsCol" prefWidth="225.0" text="Personal Points" />
+                    </columns>
+                  </TableView>
+                  <TextField layoutX="14.0" layoutY="318.0" promptText="First Name" fx:id="RFirstName" />
+                  <TextField layoutX="179.0" layoutY="318.0" promptText="Last Name" fx:id="RLastName" />
+                  <TextField layoutX="342.0" layoutY="318.0" promptText="E-mail" fx:id="REmail" />
+                  <Button layoutX="510.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Register"  fx:id="RRegister" onAction="#handleActions"/>
+                  <Button layoutX="640.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Edit" fx:id="REdit" onAction="#handleActions"/>
+                  <Button layoutX="773.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="RRemove" fx:id="RRemove" onAction="#handleActions"/>
+               </children>
+            </AnchorPane>
+        </content>
+      </Tab>
+      <Tab fx:id="CommunalTask" text="Communal Tasks" onSelectionChanged="#tabChanged">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <TableView fx:id="tasksTable" prefHeight="300.0" prefWidth="900.0">
+                    <columns>
+                      <TableColumn fx:id="taskTitle" prefWidth="300.0" text="Title" />
+                      <TableColumn fx:id="taskDescTitle" prefWidth="300.0" text="Description" />
+                        <TableColumn fx:id="taskReward" prefWidth="300.0" text="Reward Points" />
+                    </columns>
+                  </TableView>
+                  <TextField layoutX="14.0" layoutY="318.0" promptText="Title" fx:id="CTTitle" />
+                  <TextField layoutX="183.0" layoutY="318.0" promptText="Description" fx:id="CTDescription"/>
+                  <TextField layoutX="349.0" layoutY="318.0" promptText="Reward Points" fx:id="CTRewardPoints"/>
+                  <Button layoutX="525.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Register" fx:id="CTRegister" onAction="#handleActions"/>
+                  <Button layoutX="618.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Edit" fx:id="CTEdit" onAction="#handleActions"/>
+                  <Button layoutX="713.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Remove" fx:id="CTRemove" onAction="#handleActions"/>
+                  <Button layoutX="806.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Complete" fx:id="CTComplete" onAction="#handleActions"/>
+               </children>
+            </AnchorPane>
+        </content>
+      </Tab>
+      <Tab fx:id="GreenActions" text="Green Actions" onSelectionChanged="#tabChanged">
+        <content>
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <TableView fx:id="greenActionsTable" prefHeight="300.0" prefWidth="900.0">
+                           <columns>
+                              <TableColumn fx:id="greenActionTitle" prefWidth="300.0" text="Title" />
+                              <TableColumn fx:id="greenActionDescTitle" prefWidth="300.0" text="Description" />
+                              <TableColumn fx:id="greenActionReward" prefWidth="300.0" text="Reward Points" />
+                           </columns>
+                        </TableView>
+                        <TextField layoutX="14.0" layoutY="318.0" promptText="Title" fx:id="GATitle" />
+                        <TextField layoutX="183.0" layoutY="318.0" promptText="Description" fx:id="GADescription" />
+                        <TextField layoutX="349.0" layoutY="318.0" promptText="Reward Points" fx:id="GARewardPoints" />
+                        <Button layoutX="527.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Register" fx:id="GARegister" onAction="#handleActions"/>
+                        <Button layoutX="618.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Edit" fx:id="GAEdit" onAction="#handleActions"/>
+                        <Button layoutX="709.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Remove" fx:id="GARemove" onAction="#handleActions"/>
+                        <Button layoutX="806.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Complete" fx:id="GAComplete" onAction="#handleActions"/>
+                     </children>
+            </AnchorPane>
+        </content>
+      </Tab>
+      <Tab fx:id="TradeOffers" text="Trade Offers" onSelectionChanged="#tabChanged">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <TableView fx:id="tradeOffersTable" prefHeight="300.0" prefWidth="900.0">
+                    <columns>
+                        <TableColumn fx:id="tradeOfferID" prefWidth="55.0" text="ID" />
+                      <TableColumn fx:id="tradeOfferItemName" prefWidth="285.0" text="Item Name" />
+                      <TableColumn fx:id="tradeOfferPrice" prefWidth="285.0" text="Price" />
+                        <TableColumn fx:id="tradeOfferSeller" prefWidth="285.0" text="Seller" />
+                    </columns>
+                  </TableView>
+                   <TextField layoutX="14.0" layoutY="318.0" prefHeight="26.0" prefWidth="35.0" promptText="ID" fx:id="TOid" />
+                  <TextField layoutX="58.0" layoutY="318.0" promptText="Item Name" fx:id="TOItemName" />
+                  <TextField layoutX="216.0" layoutY="318.0" promptText="Price"  fx:id="TOPrice"/>
+                  <TextField layoutX="375.0" layoutY="318.0" promptText="Seller" fx:id="TOSeller" />
+                  <Button layoutX="538.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Register" fx:id="TORegister" onAction="#handleActions"/>
+                  <Button layoutX="626.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Edit" fx:id="TOEdit" onAction="#handleActions"/>
+                  <Button layoutX="716.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Remove" fx:id="TORemove" onAction="#handleActions"/>
+                  <Button layoutX="806.0" layoutY="318.0" mnemonicParsing="false" prefWidth="80.0" text="Buy Item" fx:id="TOBuyItem" onAction="#handleActions"/>
+               </children></AnchorPane>
+        </content>
+      </Tab>
+      <Tab fx:id="PointPool" text="Point Pool" onSelectionChanged="#tabChanged">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <Text layoutX="21.0" layoutY="52.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Amount of Green Point in point pool:">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="pointPoolField" layoutX="376.0" layoutY="33.0" />
+               </children></AnchorPane>
+        </content>
+      </Tab>
+  </tabs>
+</TabPane>
